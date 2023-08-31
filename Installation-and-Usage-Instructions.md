@@ -6,25 +6,24 @@
 * [Running the HCP Pipelines on example data](https://github.com/CCC-members/CiftiStorm/wiki/Installation-and-Usage-Instructions#running-the-hcp-pipelines-on-example-data)
 * [Structural Preprocessing](https://github.com/CCC-members/CiftiStorm/wiki/Installation-and-Usage-Instructions#structural-preprocessing)
 * [Functional Preprocessing](https://github.com/CCC-members/CiftiStorm/wiki/Installation-and-Usage-Instructions#functional-preprocessing)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 
 ## Prerequisites
 1. Pre 1
