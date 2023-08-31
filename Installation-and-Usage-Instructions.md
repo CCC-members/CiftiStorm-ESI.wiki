@@ -19,3 +19,12 @@
 1. Windows or Linux Operating System
 2. MATLAB >= R2018a
 3. Brainstorm Toolbox
+
+## Installation
+
+## Getting example data
+
+## Structural Preprocessing
+
+## Functional Preprocessing
+
