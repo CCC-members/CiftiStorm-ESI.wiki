@@ -4,6 +4,6 @@ Welcome to the [CiftiStorm](https://github.com/CCC-members/CiftiStorm) [CC-Lab](
 
 ## Installation and Usage Instructions
 * the [README](https://github.com/CCC-members/CiftiStorm/blob/master/README.md) file for the current release
-* the [FAQ](https://github.com/CCC-members/CiftiStorm/wiki/FAQ) and
-* the [Installation and Usage Instructions](https://github.com/CCC-members/CiftiStorm/wiki/Installation-and-Usage-Instructions) guide
+* the [[FAQ]](https://github.com/CCC-members/CiftiStorm/wiki/FAQ) and
+* the [[Installation and Usage Instructions]](https://github.com/CCC-members/CiftiStorm/wiki/Installation-and-Usage-Instructions) guide
 
