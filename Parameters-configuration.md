@@ -34,7 +34,10 @@
               - base_path           --> FSL Bet root directory
         - layer_desc         --> Layer descriptor structure
               - desc                --> Options <<white>> OR <<midthickness>> OR <<pial>> OR <<bigbrain>> multilayer like bigbrain OR <<fs_LR>> like HCP FSAve (three layers).
-        
+        - surfaces_resolution --> Numbers of vertices for downsampling each surface
+              - nverthead     --> Scalp's number of vertices. Default: 8000
+              - nvertskull    --> Skull's number of vertices. Default: 8000
+              - nvertcortex   --> Cortex's number of vertices. Default: 8000        
 
 ## Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
 
