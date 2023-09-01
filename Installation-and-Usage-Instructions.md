@@ -22,6 +22,8 @@
 3. [Brainstorm](https://neuroimage.usc.edu/brainstorm/Introduction) Toolbox
 
 ## Installation
+### Download [CiftiStorm](https://github.com/CCC-members/CiftiStorm) pipeline
+
 
 ## Getting example data
 
