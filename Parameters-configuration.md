@@ -14,30 +14,30 @@
 ### Anatomy's type parameters
     - anatomy_type:type --> Select the anatomy type to run in the (type_list) structure
     - type_list         --> List of different anatomy configurations.
-       1. default_anatomy
-          - template_name    --> Brainstorm's Anatomy template name. See **bst_templates/bst_default_anatomy.json** file as reference 
-          - default_atlas    --> Brainstorm's default atlas to use in the analysis See
-       2. hcp_anat_template
-          - base_path        --> Path directory for the anatomy template in HCP format
-          - T1w_file_name    --> T1w file name in the HCP structure
-          - Atlas_file_name  --> Alas file name in the  HCP Structure
-       3. hcp_anat_individual 
-          - base_path        --> Path directory for the anatomy template in HCP format
-          - T1w_file_name    --> T1w file name in the HCP structure
-          - Atlas_file_name  --> Alas file name in the  HCP Structure
+        1. default_anatomy
+            - template_name    --> Brainstorm's Anatomy template name. See **bst_templates/bst_default_anatomy.json** file as reference 
+            - default_atlas    --> Brainstorm's default atlas to use in the analysis See
+        2. hcp_anat_template
+            - base_path        --> Path directory for the anatomy template in HCP format
+            - T1w_file_name    --> T1w file name in the HCP structure
+            - Atlas_file_name  --> Alas file name in the  HCP Structure
+        3. hcp_anat_individual 
+            - base_path        --> Path directory for the anatomy template in HCP format
+            - T1w_file_name    --> T1w file name in the HCP structure
+            - Atlas_file_name  --> Alas file name in the  HCP Structure
     - common_params (Independent parameters for all anatomy types)
-          - mri_transformation  --> (Optional)(Transformation file to apply in the MRI)
-              - use_transformation  --> (true|false) in case you want to use MRI transformation.
-              - base_path           --> Base path directory. Subject's parent directory
-              - file_name           --> Refence file path after Subject's directory
+        - mri_transformation  --> (Optional)(Transformation file to apply in the MRI)
+            - use_transformation  --> (true|false) in case you want to use MRI transformation.
+            - base_path           --> Base path directory. Subject's parent directory
+            - file_name           --> Refence file path after Subject's directory
         - non_brain_surfaces --> FSL Bet command output
               - base_path           --> FSL Bet root directory
         - layer_desc         --> Layer descriptor structure
-              - desc                --> Options <<white>> OR <<midthickness>> OR <<pial>> OR <<bigbrain>> multilayer like bigbrain OR <<fs_LR>> like HCP FSAve (three layers).
+            - desc                --> Options <<white>> OR <<midthickness>> OR <<pial>> OR <<bigbrain>> multilayer like bigbrain OR <<fs_LR>> like HCP FSAve (three layers).
         - surfaces_resolution --> Numbers of vertices for downsampling each surface
-              - nverthead     --> Scalp's number of vertices. Default: 8000
-              - nvertskull    --> Skull's number of vertices. Default: 8000
-              - nvertcortex   --> Cortex's number of vertices. Default: 8000        
+            - nverthead     --> Scalp's number of vertices. Default: 8000
+            - nvertskull    --> Skull's number of vertices. Default: 8000
+            - nvertcortex   --> Cortex's number of vertices. Default: 8000        
 
 ## Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
 
