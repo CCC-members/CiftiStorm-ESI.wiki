@@ -12,9 +12,9 @@
 
 ### Segmentation
 1. Linux Operation System
-2. Fresurfer 6
-3. Ciftify toolbox
-4. FSL 6 or higher
+2. [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/rel6downloads) 6
+3. [Ciftify](https://edickie.github.io/ciftify/#/) toolbox
+4. [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation) 6 or higher
 
 ### Head model
 1. Windows or Linux Operating System
