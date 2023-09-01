@@ -24,10 +24,10 @@
 ## Installation
 ### Download [CiftiStorm](https://github.com/CCC-members/CiftiStorm) pipeline
 ### Configuration
-1. General process
-2. Import anatomy process
-3. Import channel process
-4. Comput Headmodel process
+1. [General process](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
+2. [Import anatomy process](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
+3. [Import channel process](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
+4. [Comput Headmodel process](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
 
 ## Getting example data
 
