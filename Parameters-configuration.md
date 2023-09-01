@@ -11,6 +11,7 @@
     - output_path   --> Path directory for the analysis outputs.
     - tmp_path      --> Path directory for temporary files. (local) as default. Define a real directory in another case. 
 ## Import anatomy process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
+### Anatomy type parameters
 
 
 ## Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
