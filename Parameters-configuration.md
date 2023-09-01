@@ -1,5 +1,5 @@
 ## General process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
-{
+   `{
     "description":"",
     "params":{
         "modality":"EEG",
@@ -19,7 +19,7 @@
         "output_path":"/mnt/Store/Data/Covid",        
         "tmp_path":"local"          
     }
-}
+}`
 
 ## Import anatomy process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
 
