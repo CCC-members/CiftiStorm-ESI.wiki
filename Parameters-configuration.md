@@ -25,6 +25,12 @@
           - base_path        --> Path directory for the anatomy template in HCP format
           - T1w_file_name    --> T1w file name in the HCP structure
           - Atlas_file_name  --> Alas file name in the  HCP Structure
+    - common_params (Independent parameters for all anatomy types)
+          - mri_transformation  --> (Optional)(Transformation file to apply in the MRI)
+          - use_transformation  --> (true|false) in case you want to use MRI transformation.
+          - base_path           --> Base path directory. Subject's parent directory
+          - file_name           --> Refence file path after Subject's directory
+        
 
 ## Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
 
