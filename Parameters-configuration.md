@@ -27,9 +27,13 @@
           - Atlas_file_name  --> Alas file name in the  HCP Structure
     - common_params (Independent parameters for all anatomy types)
           - mri_transformation  --> (Optional)(Transformation file to apply in the MRI)
-          - use_transformation  --> (true|false) in case you want to use MRI transformation.
-          - base_path           --> Base path directory. Subject's parent directory
-          - file_name           --> Refence file path after Subject's directory
+              - use_transformation  --> (true|false) in case you want to use MRI transformation.
+              - base_path           --> Base path directory. Subject's parent directory
+              - file_name           --> Refence file path after Subject's directory
+        - non_brain_surfaces --> FSL Bet command output
+              - base_path           --> FSL Bet root directory
+        - layer_desc         --> Layer descriptor structure
+              - desc                --> Options <<white>> OR <<midthickness>> OR <<pial>> OR <<bigbrain>> multilayer like bigbrain OR <<fs_LR>> like HCP FSAve (three layers).
         
 
 ## Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
