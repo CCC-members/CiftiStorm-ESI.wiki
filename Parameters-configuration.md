@@ -51,12 +51,13 @@
             - channel_layout_name  -->
 
 ## Compute Headmodel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
+    ### Default parameter configuration  
     - radii
     - conductivity
     - BemNames
     - BemCond
     - BemSelect
-    - Method
+    - Method      --> Recommended options EEG=<<openmeeg>> MEG=<<os_meg>>. Others options <<meg_sphere>> <<eeg_3sphereberg>> <<duneuro>> 
         - value
     - method_type
         - openmeeg
