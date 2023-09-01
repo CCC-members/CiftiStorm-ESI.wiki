@@ -1,9 +1,9 @@
 ## General process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
-    -- modality     --> Electrophysiology data modality (EEG or MEG)
-    -- name         --> Processing name
-    -- bst_config   --> Configuration structure for Brainstorm processing
-       -- protocol_name  --> Brainstorm protocol name
-       -- protocol_reset --> Reset the protocol information if the protocol already exists in the Brainstorm database (true|false)
+    modality     --> Electrophysiology data modality (EEG or MEG)
+    name         --> Processing name
+    bst_config   --> Configuration structure for Brainstorm processing
+        protocol_name  --> Brainstorm protocol name
+        protocol_reset --> Reset the protocol information if the protocol already exists in the Brainstorm database (true|false)
 
 ## Import anatomy process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
 
