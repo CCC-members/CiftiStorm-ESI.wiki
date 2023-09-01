@@ -14,6 +14,7 @@
 1. Linux Operation System
 2. Fresurfer 6
 3. Ciftify toolbox
+4. FSL 6 or higher
 
 ### Head model
 1. Windows or Linux Operating System
