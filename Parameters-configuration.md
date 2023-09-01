@@ -15,8 +15,8 @@
     - anatomy_type:type --> Select the anatomy type to run in the (type_list) structure
     - type_list         --> List of different anatomy configurations.
        1. default_anatomy
-          - template_name    --> Brainstorm's Anatomy template name. [Reference](https://github.com/CCC-members/CiftiStorm/blob/master/bst_templates/bst_default_anatomy.json) 
-          - default_atlas    --> Brainstorm's default atlas to use in the analysis [Reference]
+          - template_name    --> Brainstorm's Anatomy template name. [See](https://github.com/CCC-members/CiftiStorm/blob/master/bst_templates/bst_default_anatomy.json) 
+          - default_atlas    --> Brainstorm's default atlas to use in the analysis [See]
        2. hcp_anat_template
 
        3. hcp_anat_individual 
