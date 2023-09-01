@@ -1,25 +1,9 @@
 ## General process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
-   `{
-    "description":"",
-    "params":{
-        "modality":"EEG",
-        "name":"HeadModel_ICBM_Covid",
-        "description":"",
-        "colormap":"tools/mycolormap.mat",        
-        "bst_config":{
-            "description":"",
-            "protocol_name":"HeadModel_ICBM_Covid",
-            "protocol_reset":false,          
-            "bst_path":"/mnt/Develop/Tools/brainstorm3",
-            "db_path":"local",
-            "after_MaQC":{
-                "run":false
-            }
-        },        
-        "output_path":"/mnt/Store/Data/Covid",        
-        "tmp_path":"local"          
-    }
-}`
+    - modality     --> Electrophysiology data modality (EEG or MEG)
+    - name         --> Processing name
+    - bst_config   --> Configuration structure for Brainstorm processing
+       - protocol_name  --> Brainstorm protocol name
+       - protocol_reset --> Reset the protocol information if the protocol already exists in the Brainstorm database (true|false)
 
 ## Import anatomy process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
 
