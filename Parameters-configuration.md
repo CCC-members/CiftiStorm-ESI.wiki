@@ -40,8 +40,59 @@
             - nvertcortex   --> Cortex's number of vertices. Default: 8000        
 
 ## Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
-
+    - channel_type    -->  Select the type of import channel process to be used. <<1>> Use raw data. <<2>> Use BST default template
+        - raw_data    -->  Configuration for Raw data processing
+            - base_path     --> Root directory of the raw data
+            - file_location --> Reference path for the raw data (after the subject folder)
+            - data_format   --> Standart format for the data
+            - isfile        --> Define true if the data is a file or false if a folder.
+        - import_channel -->    Select the group and name of the sensor layout. See bst_templates/bst_layout_default.json file.
+            - group_layout_name    --> 
+            - channel_layout_name  -->
 
 ## Compute Headmodel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
+    - radii
+    - conductivity
+    - BemNames
+    - BemCond
+    - BemSelect
+    - Method
+        - value
+    - method_type
+        - openmeeg
+            - EEGMethod
+            - isAdjoint
+            - isAdaptative
+            - isSplit
+            - SplitLength
+        - os_meg
+            - MEGMethod
+        - duneuro
+            - FemCond
+            - FemSelect
+            - Isotropic
+            - UseTensor
+            - FemMesh
+                - Method
+                    - value
+                - MeshType
+                    - value
+                - MaxVol
+                    - value
+                - KeepRatio
+                    - value
+                - MergeMethod
+                    - value
+                - VertexDensity
+                    - value
+                - NbVertices
+                    - value
+                - NodeShift
+                    - value
+                - Downsample
+                    - value
+                - Zneck
+                    - value
+
 
 
