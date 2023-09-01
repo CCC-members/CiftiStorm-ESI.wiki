@@ -17,9 +17,9 @@
 4. [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation) 6 or higher
 
 ### Head model
-1. Windows or Linux Operating System
-2. MATLAB >= R2018a
-3. Brainstorm Toolbox
+1. Mac/Windows/Linux Operating System
+2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
+3. [Brainstorm](https://neuroimage.usc.edu/brainstorm/Introduction) Toolbox
 
 ## Installation
 
