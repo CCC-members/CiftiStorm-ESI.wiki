@@ -11,8 +11,15 @@
     - output_path   --> Path directory for the analysis outputs.
     - tmp_path      --> Path directory for temporary files. (local) as default. Define a real directory in another case. 
 ## Import anatomy process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
-### Anatomy type parameters
+### Anatomy's type parameters
+    - anatomy_type:type --> Select the anatomy type to run in the (type_list) structure
+    - type_list         --> List of different anatomy configurations.
+       1. default_anatomy
+          - template_name    --> Brainstorm's Anatomy template name. [Reference](https://github.com/CCC-members/CiftiStorm/blob/master/bst_templates/bst_default_anatomy.json) 
+          - default_atlas    --> Brainstorm's default atlas to use in the analysis [Reference]
+       2. hcp_anat_template
 
+       3. hcp_anat_individual 
 
 ## Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
 
