@@ -7,7 +7,7 @@
 Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/ariosky_neuroinformatics-collaboratory_org/EnvIZVoYfRFJkID1HAEPzMQBev2_EdBp6RisVPTId4gENQ?e=RUzONn)
 ## Configure the properties files
 *  For the sample data, only modify the following parameters
-*  To check the full parameters configuration see: 
+*  Check the full parameters configuration [Here](https://github.com/CCC-members/CiftiStorm/wiki/Parameters-configuration) 
 1. CiftiStrom/config_properties/[general_params.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
 >     .....
 >     "bst_config":{
