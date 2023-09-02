@@ -18,9 +18,38 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 >     "output_path":"/path/to/outputs",
 >     .....   
 2. CiftiStrom/config_properties/[process_import_anat.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
+>   "type_list":[
+>        {
+>            ......
+>        },
+>        {
+>            .....
+>        },
+>        {
+>            "id":3,
+>            .....,
+>            "base_path":"/root/path/to/Ciftify",
+>            "T1w_file_name":"T1w.nii.gz",
+>            "Atlas_file_name":"aparc.a2009s+aseg.nii.gz"
+>        }
+>    ],
+>    .....,
+>    "non_brain_surfaces":{
+>        .....
+>        "base_path":"/root/path/to/Non-brain_Surfaces"
+>    }
+>    .....
 
 3. CiftiStrom/config_properties/[process_import_channel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
-
+>    .....
+>    Keep for default values
+>    .....
 4. CiftiStrom/config_properties/[process_comp_headmodel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
+>    .....
+>    Keep for default values
+>    .....
 
 ## Run CiftiStorm pipeline
+1. Open MATLAB on CiftiStrom pipeline folder
+2. Run on console "Main nogui" command
+
