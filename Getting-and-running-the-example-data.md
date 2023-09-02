@@ -3,8 +3,12 @@
 2. [Configure the files](https://github.com/CCC-members/CiftiStorm/wiki/Getting-and-runing-the-example-data#configure-the-files)
 3. [Run CiftiStorm pipeline](https://github.com/CCC-members/CiftiStorm/wiki/Getting-and-runing-the-example-data#run-ciftistorm-pipeline)
 
-## Download the test data
-
+## Test data
+Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/ariosky_neuroinformatics-collaboratory_org/EnvIZVoYfRFJkID1HAEPzMQBev2_EdBp6RisVPTId4gENQ?e=RUzONn)
 ## Configure the files
+1. CiftiStrom/config_properties/general_params.json
+2. CiftiStrom/config_properties/process_import_anat.json
+3. CiftiStrom/config_properties/process_import_channel.json
+4. CiftiStrom/config_properties/process_comp_headmodel.json
 
 ## Run CiftiStorm pipeline
