@@ -30,14 +30,14 @@
             - use_transformation  --> (true|false) in case you want to use MRI transformation.
             - base_path           --> Base path directory. Subject's parent directory
             - file_name           --> Reference file path after Subject's directory
-        - non_brain_surfaces --> FSL Bet command output
-              - base_path           --> FSL Bet root directory
-        - layer_desc         --> Layer descriptor structure
+        - non_brain_surfaces  --> FSL Bet command output
+              - base_path         --> FSL Bet root directory
+        - layer_desc          --> Layer descriptor structure
             - desc                --> Options <<white>> OR <<midthickness>> OR <<pial>> OR <<bigbrain>> multilayer like bigbrain OR <<fs_LR>> like HCP FSAve (three layers).
         - surfaces_resolution --> Numbers of vertices for downsampling each surface
-            - nverthead     --> Scalp's number of vertices. Default: 8000
-            - nvertskull    --> Skull's number of vertices. Default: 8000
-            - nvertcortex   --> Cortex's number of vertices. Default: 8000        
+            - nverthead           --> Scalp's number of vertices. Default: 8000
+            - nvertskull          --> Skull's number of vertices. Default: 8000
+            - nvertcortex         --> Cortex's number of vertices. Default: 8000        
 
 ## Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
     - channel_type    -->  Select the type of import channel process to be used. <<1>> Use raw data. <<2>> Use BST default template
@@ -75,25 +75,25 @@
             - UseTensor        --> Default: 0
             - FemMesh          -->
                 - Method       --> <<iso2mesh>> <<brain2mesh>> <<simnibs>> <<roast>> <<fieldtrip>>
-                    - value    --> Default:iso2mesh
+                    - value        --> Default:iso2mesh
                 - MeshType     --> iso2mesh=<<tetrahedral>>.  simnibs=<<tetrahedral>>. roast=<<hexahedral>>|<<tetrahedral>>.  fieldtrip=<<hexahedral>>|<<tetrahedral>>
-                    - value    --> Default: tetrahedral
+                    - value        --> Default: tetrahedral
                 - MaxVol       --> iso2mesh Max tetrahedral volume (10=coarse, 0.0001=fine)
-                    - value    --> Default: 0.1
+                    - value        --> Default: 0.1
                 - KeepRatio    --> iso2mesh Percentage of elements kept (1-100%)
-                    - value    --> Default: 100
+                    - value        --> Default: 100
                 - MergeMethod  --> iso2mesh <<mergemesh>>|<<mergesurf>> Function used to merge the meshes
-                    - value    --> Default: mergesurf
+                    - value        --> Default: mergesurf
                 - VertexDensity--> SimNIBS <<0.1 - X>> setting the vertex density (nodes per mm2)  of the surface meshes
-                    - value    --> Default: 0.5
+                    - value        --> Default: 0.5
                 - NbVertices   --> SimNIBS Number of vertices for the cortex surface imported from CAT12
-                    - value    --> Default: 15000
+                    - value        --> Default: 15000
                 - NodeShift    --> FieldTrip <<0 - 0.49>> Improves the geometrical properties of the mesh
-                    - value    --> Default: 0.3
+                    - value        --> Default: 0.3
                 - Downsample   --> FieldTrip Integer, Downsampling factor to apply to the volumes before meshing
-                    - value    --> Default: 3
+                    - value        --> Default: 3
                 - Zneck        --> Input T1/T2: Cut volumes below neck (MNI Z-coordinate)
-                    - value    --> Default: -115
+                    - value        --> Default: -115
 
 
 
