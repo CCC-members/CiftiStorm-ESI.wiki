@@ -9,14 +9,14 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 1. CiftiStrom/config_properties/[general_params.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
 * For the sample data only modify the follows parameters
 
-    .....
-    "bst_config":{
-        .....
-        "bst_path":"/root/path/to/brainstorm3",
-        .....
-    }
-    "output_path":"/path/to/outputs",
-    .....
+`    .....`
+    `"bst_config":{`
+        `.....`
+        `"bst_path":"/root/path/to/brainstorm3",`
+        `.....`
+    `}`
+    `"output_path":"/path/to/outputs",`
+    `.....`
         
 2. CiftiStrom/config_properties/[process_import_anat.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
 
