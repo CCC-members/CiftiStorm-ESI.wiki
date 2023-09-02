@@ -18,7 +18,7 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 >     "output_path":"/path/to/outputs",
 >     .....   
 2. CiftiStrom/config_properties/[process_import_anat.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
->    "type_list":[
+> "type_list":[
 >         {
 >             ......
 >         },
