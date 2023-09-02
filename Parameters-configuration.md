@@ -51,7 +51,7 @@
             - channel_layout_name  -->
 
 ## Compute Headmodel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
-    ### Default parameter configuration  
+### Default parameter configuration
     - radii
     - conductivity
     - BemNames
