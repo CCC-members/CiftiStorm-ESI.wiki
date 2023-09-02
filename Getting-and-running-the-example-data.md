@@ -43,11 +43,11 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 
 3. CiftiStrom/config_properties/[process_import_channel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
 >     .....
->     Keep for default values
+>     Keep the default values for the example
 >     .....
 4. CiftiStrom/config_properties/[process_comp_headmodel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
 >     .....
->     Keep for default values
+>     Keep the default values for the example
 >     .....
 
 ## Run CiftiStorm pipeline
