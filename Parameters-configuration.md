@@ -26,14 +26,14 @@
             - T1w_file_name    --> T1w file name in the HCP structure
             - Atlas_file_name  --> Alas file name in the  HCP Structure
     - common_params (Independent parameters for all anatomy types)
-        - mri_transformation  --> (Optional)(Transformation file to apply in the MRI)
-            - use_transformation  --> (true|false) in case you want to use MRI transformation.
-            - base_path           --> Base path directory. Subject's parent directory
-            - file_name           --> Reference file path after Subject's directory
-        - non_brain_surfaces  --> FSL Bet command output
-              - base_path         --> FSL Bet root directory
-        - layer_desc          --> Layer descriptor structure
-            - desc                --> Options <<white>> OR <<midthickness>> OR <<pial>> OR <<bigbrain>> multilayer like bigbrain OR <<fs_LR>> like HCP FSAve (three layers).
+        - mri_transformation   --> (Optional)(Transformation file to apply in the MRI)
+            - use_transformation   --> (true|false) in case you want to use MRI transformation.
+            - base_path            --> Base path directory. Subject's parent directory
+            - file_name            --> Reference file path after Subject's directory
+        - non_brain_surfaces   --> FSL Bet command output
+              - base_path          --> FSL Bet root directory
+        - layer_desc           --> Layer descriptor structure
+            - desc                 --> Options <<white>> OR <<midthickness>> OR <<pial>> OR <<bigbrain>> multilayer like bigbrain OR <<fs_LR>> like HCP FSAve (three layers).
         - surfaces_resolution --> Numbers of vertices for downsampling each surface
             - nverthead           --> Scalp's number of vertices. Default: 8000
             - nvertskull          --> Skull's number of vertices. Default: 8000
@@ -57,8 +57,8 @@
     - BemNames       --> Default: ["Scalp","Skull","Brain"]
     - BemCond        --> Default: [1,0.0125,1]
     - BemSelect      --> Default: [true,true,true]
-    - Method      --> Recommended options EEG=<<openmeeg>> MEG=<<os_meg>>. Others options <<meg_sphere>> <<eeg_3sphereberg>> <<duneuro>> 
-        - value   --> 
+    - Method         --> Recommended options EEG=<<openmeeg>> MEG=<<os_meg>>. Others options <<meg_sphere>> <<eeg_3sphereberg>> <<duneuro>> 
+        - value          --> 
     - method_type        -->
         - openmeeg
             - EEGMethod        -->
