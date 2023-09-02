@@ -8,7 +8,6 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 ## Configure the properties files
 1. CiftiStrom/config_properties/[general_params.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
 * For the sample data, only modify the following parameters
-
 >     .....
 >     "bst_config":{
 >         .....
@@ -16,8 +15,7 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 >         .....
 >     }
 >     "output_path":"/path/to/outputs",
->     .....
->         
+>     .....   
 2. CiftiStrom/config_properties/[process_import_anat.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
 
 3. CiftiStrom/config_properties/[process_import_channel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
