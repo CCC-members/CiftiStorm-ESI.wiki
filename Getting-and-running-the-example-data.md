@@ -6,9 +6,12 @@
 ## Test data
 Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/ariosky_neuroinformatics-collaboratory_org/EnvIZVoYfRFJkID1HAEPzMQBev2_EdBp6RisVPTId4gENQ?e=RUzONn)
 ## Configure the files
-1. CiftiStrom/config_properties/general_params.json
-2. CiftiStrom/config_properties/process_import_anat.json
-3. CiftiStrom/config_properties/process_import_channel.json
-4. CiftiStrom/config_properties/process_comp_headmodel.json
+1. CiftiStrom/config_properties/[general_params.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
+
+2. CiftiStrom/config_properties/[process_import_anat.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
+
+3. CiftiStrom/config_properties/[process_import_channel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
+
+4. CiftiStrom/config_properties/[process_comp_headmodel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
 
 ## Run CiftiStorm pipeline
