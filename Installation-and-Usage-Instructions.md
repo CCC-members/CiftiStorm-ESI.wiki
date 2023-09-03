@@ -42,7 +42,7 @@
 4. Compute Headmodel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
 
 ## Getting example data
-
+Get the example data in this [link]() and check the [documentation](https://github.com/CCC-members/CiftiStorm/wiki/Getting-and-running-the-example-data)
 ## Structural Preprocessing
 
 ## Functional Preprocessing
