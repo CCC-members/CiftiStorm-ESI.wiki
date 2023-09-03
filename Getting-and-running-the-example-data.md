@@ -31,7 +31,7 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 >             .....,
 >             "base_path":"/root/path/to/Ciftify",
 >             "T1w_file_name":"T1w.nii.gz",
->             "Atlas_file_name":"aparc.a2009s+aseg.nii.gz"
+>             "Atlas_file_name":"aparc+aseg.nii.gz"
 >         }
 >     ],
 >     .....,
