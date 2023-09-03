@@ -5,6 +5,25 @@
 
 ## Test data
 Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/ariosky_neuroinformatics-collaboratory_org/EnvIZVoYfRFJkID1HAEPzMQBev2_EdBp6RisVPTId4gENQ?e=RUzONn)
+### Test data structure
+    CiftiStorm_test_data.zip
+        - Test_data
+            - Ciftify   --> Ciftify outputs for the sample subjects
+                - sub-CBM00001
+                - sub-CBM00002
+                - sub-CBM00005
+                - sub-CBM00007
+                - sub-CBM00008
+                - sub-CBM00009
+                - sub-CBM00010
+            - Non_brain --> FSL Bet outputs for the sample subjects
+                - sub-CBM00001
+                - sub-CBM00002
+                - sub-CBM00005
+                - sub-CBM00007
+                - sub-CBM00008
+                - sub-CBM00009
+                - sub-CBM00010
 ## Configure the properties files
 *  For the sample data, only modify the following parameters and keep the default parameter's values
 *  Check the full parameters configuration [Here](https://github.com/CCC-members/CiftiStorm/wiki/Parameters-configuration) 
