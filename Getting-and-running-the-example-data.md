@@ -51,6 +51,14 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 >     .....
 
 ## Run CiftiStorm pipeline
-1. Open MATLAB on CiftiStrom pipeline folder
+1. Open MATLAB on the CiftiStorm pipeline folder
 2. Run on Matlab console "Main nogui" command
 
+## CiftiStorm Manual Quality Control
+1. On the CiftiStorm output folder find the "BST/Reports" directory, then identify the current Subject and open the SubjectID.html file to check the quality of each processing step.
+2. Open the current subject on Brainstrom and correct the possible issues.
+3. Rerun CiftiStrom pipeline after change the parameter after_MaQC as true on [CiftiStorm](https://github.com/CCC-members/CiftiStorm/tree/master)/[config_properties](https://github.com/CCC-members/CiftiStorm/tree/master/config_properties)
+/[general_params.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json) 
+>     "after_MaQC":{
+>          "run":true
+>      }
