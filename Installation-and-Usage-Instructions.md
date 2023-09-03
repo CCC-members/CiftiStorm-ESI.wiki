@@ -10,7 +10,7 @@
 
 ## Prerequisites
 
-### Segmentation
+### Structural Preprocessing
 1. Linux Operation System
 2. [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/rel6downloads) 6
 3. [Ciftify](https://edickie.github.io/ciftify/#/) toolbox
