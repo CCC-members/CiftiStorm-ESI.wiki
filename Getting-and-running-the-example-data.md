@@ -53,7 +53,7 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 ## Run CiftiStorm pipeline
 1. Open MATLAB on the CiftiStorm pipeline folder
 2. Run on Matlab console "Main nogui" command
-> >> Main nogui
+>  Main nogui
 
 
 ## CiftiStorm Manual Quality Control
