@@ -34,7 +34,8 @@
 
 ## Installation
 ### Download [CiftiStorm](https://github.com/CCC-members/CiftiStorm) pipeline
-### Configuration
+### CiftiStorm configuration
+* Check the full parameters description [Here](https://github.com/CCC-members/CiftiStorm/wiki/Parameters-configuration)
 1. General process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
 2. Import anatomy process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
 3. Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
