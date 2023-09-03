@@ -74,6 +74,9 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 2. Run on Matlab console "Main nogui" command
 >     Main nogui
 
+## Output structure
+
+
 ## CiftiStorm Manual Quality Control
 1. On the CiftiStorm output folder, find the "/BST/Reports" directory, then identify the current Subject and open the SubjectID.html file to check the quality of each processing step.
 2. Open the current subject on Brainstorm and correct the possible issues.
