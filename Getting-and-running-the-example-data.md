@@ -59,7 +59,6 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 >         "base_path":"/root/path/to/Non-brain_Surfaces"
 >     }
 >     .....
-
 3. CiftiStrom/config_properties/[process_import_channel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
 >     .....
 >     Keep the default values for the example
@@ -68,12 +67,10 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/
 >     .....
 >     Keep the default values for the example
 >     .....
-
 ## Run CiftiStorm pipeline
 1. Open MATLAB on the CiftiStorm pipeline folder
 2. Run on Matlab console "Main nogui" command
 >     Main nogui
-
 ## Output structure
 
 
