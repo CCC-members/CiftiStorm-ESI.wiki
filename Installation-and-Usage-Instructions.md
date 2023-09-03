@@ -16,10 +16,21 @@
 3. [Ciftify](https://edickie.github.io/ciftify/#/) toolbox
 4. [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation) 6 or higher
 
-### Head model
+### CiftiStorm processing
 1. Mac/Windows/Linux Operating System
 2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
 3. [Brainstorm](https://neuroimage.usc.edu/brainstorm/Introduction) Toolbox
+4. [CiftiStrom](https://github.com/CCC-members/CiftiStorm)
+
+### Structural and Functional integrator
+1. Mac/Windows/Linux Operating System
+2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
+3. 
+
+### ESI processing
+1. Mac/Windows/Linux Operating System
+2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
+3. [BC-VARETA Toolbox](https://github.com/CCC-members/BC-VARETA_Toolbox)
 
 ## Installation
 ### Download [CiftiStorm](https://github.com/CCC-members/CiftiStorm) pipeline
