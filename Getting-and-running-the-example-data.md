@@ -4,10 +4,10 @@
 3. [Run CiftiStorm pipeline](https://github.com/CCC-members/CiftiStorm/wiki/Getting-and-running-the-example-data#run-ciftistorm-pipeline)
 
 ## Test data
-Download the test data [here](https://lstneuro-my.sharepoint.com/:f:/g/personal/ariosky_neuroinformatics-collaboratory_org/EnvIZVoYfRFJkID1HAEPzMQBev2_EdBp6RisVPTId4gENQ?e=RUzONn)
+Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/ariosky_neuroinformatics-collaboratory_org/EWhImrl39pBIr7EW11sVR4MBe-ydmnG_DpqG0vOqoEWI0A?e=xesH0x)
 ### Test data structure
     CiftiStorm_test_data.zip
-        - Test_data
+        - CiftiStorm_test_data
             - Ciftify   --> Ciftify outputs for the sample subjects
                 - sub-CBM00001
                 - sub-CBM00002
