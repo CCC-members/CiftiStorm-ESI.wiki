@@ -20,7 +20,7 @@
 1. Mac/Windows/Linux Operating System
 2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
 3. [Brainstorm](https://neuroimage.usc.edu/brainstorm/Introduction) Toolbox
-4. [CiftiStrom](https://github.com/CCC-members/CiftiStorm)
+4. [CiftiStrom-ESI](https://github.com/CCC-members/CiftiStorm)
 
 ### Structural and Functional integrator
 1. Mac/Windows/Linux Operating System
