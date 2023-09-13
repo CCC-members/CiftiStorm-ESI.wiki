@@ -15,7 +15,7 @@
 2. [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/rel6downloads) 6
 3. [Ciftify](https://edickie.github.io/ciftify/#/) toolbox
 4. [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation) 6 or higher
-5. [HCP_Compliant_processor](https://github.com/CCC-members/HCP_compliant_processor)
+5. [/tools/HCP_CompProc](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/HCP_CompProc) OR [HCP_Compliant_processor](https://github.com/CCC-members/HCP_compliant_processor)
 
 ### CiftiStorm-ESI processing
 1. Mac/Windows/Linux Operating System
@@ -26,12 +26,12 @@
 ### Structural and Functional integrator
 1. Mac/Windows/Linux Operating System
 2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
-3. [MEEGprep](https://github.com/CCC-members/MEEGprep)
+3. [MEEGprep](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/MEEG_Prep) OR [MEEGprep](https://github.com/CCC-members/MEEGprep)
 
 ### ESI processing
 1. Mac/Windows/Linux Operating System
 2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
-3. [BC-VARETA Toolbox](https://github.com/CCC-members/BC-VARETA_Toolbox)
+3. [BC-VARETA](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/BC-VARETA) OR [BC-VARETA Toolbox](https://github.com/CCC-members/BC-VARETA_Toolbox)
 
 ## Installation
 ### Download [CiftiStorm](https://github.com/CCC-members/CiftiStorm) pipeline
