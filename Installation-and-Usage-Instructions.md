@@ -25,7 +25,7 @@
 ### Structural and Functional integrator
 1. Mac/Windows/Linux Operating System
 2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
-3. 
+3. [MEEGprep](https://github.com/CCC-members/MEEGprep)
 
 ### ESI processing
 1. Mac/Windows/Linux Operating System
