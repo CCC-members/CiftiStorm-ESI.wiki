@@ -15,8 +15,9 @@
 2. [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/rel6downloads) 6
 3. [Ciftify](https://edickie.github.io/ciftify/#/) toolbox
 4. [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation) 6 or higher
+5. [HCP_Compliant_processor](https://github.com/CCC-members/HCP_compliant_processor)
 
-### CiftiStorm processing
+### CiftiStorm-ESI processing
 1. Mac/Windows/Linux Operating System
 2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
 3. [Brainstorm](https://neuroimage.usc.edu/brainstorm/Introduction) Toolbox
