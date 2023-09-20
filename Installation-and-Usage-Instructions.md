@@ -28,7 +28,7 @@
 2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
 3. [MEEGprep](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/MEEGprep) OR [MEEGprep](https://github.com/CCC-members/MEEGprep)
 
-### ESI processing
+### ESI processing (BC-VARETA Toolbox)
 1. Mac/Windows/Linux Operating System
 2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
 3. [BC-VARETA](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/BC-VARETA) OR [BC-VARETA Toolbox](https://github.com/CCC-members/BC-VARETA_Toolbox)
