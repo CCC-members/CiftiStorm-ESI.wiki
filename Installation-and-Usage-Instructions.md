@@ -43,7 +43,7 @@
 4. Compute Headmodel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
 
 ## Getting example data
-Get the example data in this [link]() and check the [documentation](https://github.com/CCC-members/CiftiStorm/wiki/Getting-and-running-the-example-data)
+Get the example data in this [link](https://lstneuro-my.sharepoint.com/:u:/g/personal/ariosky_neuroinformatics-collaboratory_org/EXsLuUZJ-T1Dlf8kuU73xXkBZR5ckPz8vQK0xFBZlacWAA?e=t7CfZ4) and check the [documentation](https://github.com/CCC-members/CiftiStorm/wiki/Getting-and-running-the-example-data)
 ## Structural Preprocessing
 
 ## Functional Preprocessing
