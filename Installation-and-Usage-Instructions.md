@@ -34,7 +34,7 @@
 3. [BC-VARETA](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/BC-VARETA) OR [BC-VARETA Toolbox](https://github.com/CCC-members/BC-VARETA_Toolbox)
 
 ## Installation
-### Download [CiftiStorm](https://github.com/CCC-members/CiftiStorm) pipeline
+### Download [CiftiStorm-ESI](https://github.com/CCC-members/CiftiStorm) pipeline
 ### CiftiStorm configuration
 * Check the full parameters description [Here](https://github.com/CCC-members/CiftiStorm/wiki/Parameters-configuration)
 1. General process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
