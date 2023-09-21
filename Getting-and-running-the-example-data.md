@@ -11,16 +11,18 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/
             - Ciftify   --> Ciftify outputs for the sample subjects
                 - sub-CBM00001
                 - sub-CBM00002
-                - sub-CBM00005
-                - sub-CBM00007
                 - sub-CBM00008
                 - sub-CBM00009
                 - sub-CBM00010
             - Non_brain --> FSL Bet outputs for the sample subjects
                 - sub-CBM00001
                 - sub-CBM00002
-                - sub-CBM00005
-                - sub-CBM00007
+                - sub-CBM00008
+                - sub-CBM00009
+                - sub-CBM00010
+            - EEG --> CHBMP sample data in BiDS format
+                - sub-CBM00001
+                - sub-CBM00002
                 - sub-CBM00008
                 - sub-CBM00009
                 - sub-CBM00010
@@ -82,3 +84,5 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/
 >     "after_MaQC":{
 >          "run":true
 >      }
+** Run
+>     Main nogui
