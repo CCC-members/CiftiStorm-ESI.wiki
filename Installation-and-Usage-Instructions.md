@@ -42,9 +42,11 @@
 3. Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
 4. Compute Headmodel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
 ### MEEGprep configuration
+* Check the full parameters description [Here]()
 1. General process [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/MEEGprep/config_properties/general_params.json)
 2. Functional data [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/MEEGprep/config_properties/process_prep_data.json)
 ### BC-VARETA configuration
+* Check the full parameters description [Here]()
 1. General parameters [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/BC-VARETA/bcv_properties/general_params.json)
 2. Sensor level parameters [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/BC-VARETA/bcv_properties/sensor_params.json)
 3. Activation level parameters [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/BC-VARETA/bcv_properties/activation_params.json)
