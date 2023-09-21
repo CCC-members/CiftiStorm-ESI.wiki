@@ -42,17 +42,15 @@
 3. Import channel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
 4. Compute Headmodel process [[File]](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
 ### MEEGprep configuration
-1. General process [[File]]()
-2. Functional data [[File]]()
+1. General process [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/MEEGprep/config_properties/general_params.json)
+2. Functional data [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/MEEGprep/config_properties/process_prep_data.json)
 ### BC-VARETA configuration
-1. General parameters [[File]]()
-2. Sensor level parameters [[File]]()
-3. Activation level parameters [[File]]()
-3. Connectivity level parameters [[File]]()
+1. General parameters [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/BC-VARETA/bcv_properties/general_params.json)
+2. Sensor level parameters [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/BC-VARETA/bcv_properties/sensor_params.json)
+3. Activation level parameters [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/BC-VARETA/bcv_properties/activation_params.json)
+3. Connectivity level parameters [[File]](https://github.com/CCC-members/CiftiStorm-ESI/blob/master/tools/BC-VARETA/bcv_properties/connectivity_params.json)
 
 ## Getting example data
 Get the example data in this [link](https://lstneuro-my.sharepoint.com/:u:/g/personal/ariosky_neuroinformatics-collaboratory_org/EXsLuUZJ-T1Dlf8kuU73xXkBZR5ckPz8vQK0xFBZlacWAA?e=t7CfZ4) and check the [documentation](https://github.com/CCC-members/CiftiStorm/wiki/Getting-and-running-the-example-data)
-## Structural Preprocessing
 
-## Functional Preprocessing
 
