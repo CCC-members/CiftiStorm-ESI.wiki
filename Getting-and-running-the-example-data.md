@@ -86,3 +86,6 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/
 >      }
 * Run
 >     Main nogui
+## Run [tools/MEEGprep](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/MEEGprep) (Structural and Functional integrator)
+
+## Run [tools/BC-VARETA](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/BC-VARETA) (ESI processing)
