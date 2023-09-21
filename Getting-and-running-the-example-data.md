@@ -84,5 +84,5 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/
 >     "after_MaQC":{
 >          "run":true
 >      }
-** Run
+* Run
 >     Main nogui
