@@ -4,7 +4,7 @@ Welcome to the [CiftiStorm](https://github.com/CCC-members/CiftiStorm) the [Cuba
 
 ***
 ### CiftiStorm general diagram
-![CiftiStorm general diagram](https://github.com/CCC-members/CiftiStorm/blob/master/figures/Figure%201.jpg)
+![CiftiStorm general diagram](https://github.com/CCC-members/CiftiStorm/blob/master/figures/Figure%201.png)
 
 ## Installation and Usage Instructions
 * the [README](https://github.com/CCC-members/CiftiStorm/blob/master/README.md) file for the current release
