@@ -74,13 +74,13 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/
 >     Keep the default values for the example
 >     .....
 5. CiftiStrom/cfs_properties/[process_integration.json](https://github.com/CCC-members/CiftiStorm/blob/master/cfs_properties/process_integration.json)
->{
+>
 >    .....
 >    "preproc_data":{
 >        "description":"Select the base path for the  preprocessed EEG or MEG",
 >        "base_path":"/root/path/to/preprocessed/MEEG/data"
->    .....
->}
+>    }
+>
 
 ## Run CiftiStorm pipeline
 1. Open MATLAB on the CiftiStorm pipeline folder
