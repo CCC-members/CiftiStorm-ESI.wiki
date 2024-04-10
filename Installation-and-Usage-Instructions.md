@@ -28,7 +28,7 @@
 2. [MATLAB](https://www.mathworks.com/products/matlab.html) >= R2018a
 3. [Brainstorm](https://neuroimage.usc.edu/brainstorm/Introduction) Toolbox
 4. [CiftiStrom-ESI](https://github.com/CCC-members/CiftiStorm)
-#### CiftiStorm inputs
+#### CiftiStorm data inputs
 1. Ciftify outputs (Structurals segmentation)
 2. FSL_bet outputs (Non-brain tissue)
 3. EEGLAB outputs (MEEG preprocessed)
