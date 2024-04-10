@@ -26,10 +26,14 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/
                 - sub-CBM00008
                 - sub-CBM00009
                 - sub-CBM00010
+
+
+## Run [plugins/MEEGprep](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/MEEGprep) (Structural and Functional integrator)
+
 ## Configure the properties files
 *  For the sample data, only modify the following parameters and keep the default parameter's values
 *  Check the full parameters configuration [Here](https://github.com/CCC-members/CiftiStorm/wiki/Parameters-configuration) 
-1. CiftiStrom/config_properties/[general_params.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/general_params.json)
+1. CiftiStrom/cfs_properties/[general_params.json](https://github.com/CCC-members/CiftiStorm/blob/master/cfs_properties/general_params.json)
 >     .....
 >     "bst_config":{
 >         .....
@@ -38,7 +42,7 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/
 >     }
 >     "output_path":"/path/to/outputs",
 >     .....   
-2. CiftiStrom/config_properties/[process_import_anat.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_anat.json)
+2. CiftiStrom/cfs_properties/[process_import_anat.json](https://github.com/CCC-members/CiftiStorm/blob/master/cfs_properties/process_import_anat.json)
 >     .....
 >     "type_list":[
 >         {
@@ -61,14 +65,23 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/
 >         "base_path":"/root/path/to/Non-brain_Surfaces"
 >     }
 >     .....
-3. CiftiStrom/config_properties/[process_import_channel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_import_channel.json)
+3. CiftiStrom/cfs_properties/[process_import_channel.json](https://github.com/CCC-members/CiftiStorm/blob/master/cfs_properties/process_import_channel.json)
 >     .....
 >     Keep the default values for the example
 >     .....
-4. CiftiStrom/config_properties/[process_comp_headmodel.json](https://github.com/CCC-members/CiftiStorm/blob/master/config_properties/process_comp_headmodel.json)
+4. CiftiStrom/cfs_properties/[process_comp_headmodel.json](https://github.com/CCC-members/CiftiStorm/blob/master/cfs_properties/process_comp_headmodel.json)
 >     .....
 >     Keep the default values for the example
 >     .....
+5. CiftiStrom/cfs_properties/[process_integration.json](https://github.com/CCC-members/CiftiStorm/blob/master/cfs_properties/process_integration.json)
+>{
+>    .....
+>    "preproc_data":{
+>        "description":"Select the base path for the  preprocessed EEG or MEG",
+>        "base_path":"/root/path/to/preprocessed/MEEG/data"
+>    .....
+>}
+
 ## Run CiftiStorm pipeline
 1. Open MATLAB on the CiftiStorm pipeline folder
 2. Run on Matlab console "Main nogui" command
@@ -86,6 +99,6 @@ Download the test data [here](https://lstneuro-my.sharepoint.com/:u:/g/personal/
 >      }
 * Run
 >     Main nogui
-## Run [tools/MEEGprep](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/MEEGprep) (Structural and Functional integrator)
 
-## Run [tools/BC-VARETA](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/BC-VARETA) (ESI processing)
+
+## Run [plugins/BC-VARETA](https://github.com/CCC-members/CiftiStorm-ESI/tree/master/tools/BC-VARETA) (ESI processing)
